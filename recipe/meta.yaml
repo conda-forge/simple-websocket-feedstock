@@ -1,13 +1,13 @@
 {% set name = "simple-websocket" %}
-{% set version = "1.1.0" %}
+{% set version = "1.2.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/simple_websocket-{{ version }}.tar.gz
-  sha256: 7939234e7aa067c534abdab3a9ed933ec9ce4691b0713c78acb195560aa52ae4
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/simple_websocket-{{ version }}.tar.gz
+  sha256: f2a6041bbef09314e3d9a750c073d883a97712b18b9a6398575519cedf73c023
 
 build:
   noarch: python
