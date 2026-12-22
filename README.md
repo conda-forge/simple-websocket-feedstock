@@ -3,11 +3,13 @@ About simple-websocket-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/simple-websocket-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/miguelgrinberg/simple-websocket
+Home: https://code.miguelgrinberg.com/miguelgrinberg/simple-websocket
 
 Package license: MIT
 
 Summary: Simple WebSocket server and client for Python
+
+Documentation: https://simple-websocket-py.readthedocs.io/
 
 Current build status
 ====================

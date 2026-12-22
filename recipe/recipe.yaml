@@ -1,0 +1,46 @@
+schema_version: 1
+
+context:
+  version: "1.2.1"
+
+package:
+  name: simple-websocket
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/s/simple-websocket/simple_websocket-${{ version }}.tar.gz
+  sha256: f2a6041bbef09314e3d9a750c073d883a97712b18b9a6398575519cedf73c023
+
+build:
+  number: 0
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - setuptools >=61.2
+    - pip
+  run:
+    - python >=${{ python_min }}
+    - wsproto
+
+tests:
+  - python:
+      imports:
+        - simple_websocket
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  summary: Simple WebSocket server and client for Python
+  license: MIT
+  license_file: LICENSE
+  homepage: https://code.miguelgrinberg.com/miguelgrinberg/simple-websocket
+  documentation: https://simple-websocket-py.readthedocs.io/
+
+extra:
+  recipe-maintainers:
+    - woutdenolf
