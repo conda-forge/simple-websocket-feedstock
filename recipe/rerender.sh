@@ -1,9 +1,5 @@
 #!/usr/bin/env bash
-# Lint recipe/recipe.yaml and re-render the feedstock.
-# Run it after generate.sh, when you have reviewed the recipe.
-#
-# Requirements (from conda-forge):
-#   conda-smithy
+# Lint recipe.yaml and re-render the feedstock.
 set -e
 
 SCRIPT_ROOT="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
