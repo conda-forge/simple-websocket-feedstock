@@ -1,10 +1,5 @@
 #!/usr/bin/env bash
-# Generate recipe/recipe.yaml (V1 format) from PyPI.
-#
-# Requirements (from conda-forge, Python >=3.11):
-#   grayskull conda-recipe-manager
-#
-# Review the recipe, then run rerender.sh.
+# Generate recipe.yaml from PyPI. Review it, then run rerender.sh.
 set -e
 
 SCRIPT_ROOT="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"

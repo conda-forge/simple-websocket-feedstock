@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.2.1"
+  version: "1.2.2"
 
 package:
   name: simple-websocket
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/simple-websocket/simple_websocket-${{ version }}.tar.gz
-  sha256: f2a6041bbef09314e3d9a750c073d883a97712b18b9a6398575519cedf73c023
+  sha256: 740d281a7463ffdcb924b4ac8e02b08a2b117fcee4379f7dfc465939a2cb72a4
 
 build:
   number: 0
